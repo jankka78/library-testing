@@ -1,10 +1,10 @@
 import { describe, it, expect } from "vitest";
 
-import add from "../library/src/add.js";
-import camelCase from "../library/src/camelCase.js";
-import chunk from "../library/src/chunk.js";
-import isEmpty from "../library/src/isEmpty.js";
-import upperFirst from "../library/src/upperFirst.js";
+import add from "../src/add.js";
+import camelCase from "../src/camelCase.js";
+import chunk from "../src/chunk.js";
+import isEmpty from "../src/isEmpty.js";
+import upperFirst from "../src/upperFirst.js";
 
 describe("Utility functions", () => {
   describe("add", () => {
